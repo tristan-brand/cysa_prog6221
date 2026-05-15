@@ -1,0 +1,246 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:Chatbot.Avalonia.ViewModels"
+             x:Class="Chatbot.Avalonia.Views.StartupView"
+             x:DataType="vm:StartupViewModel">
+    <Grid RowDefinitions="Auto,*"
+          Background="#F6F8FB">
+        <Border Grid.Row="0"
+                Background="#FFFFFF"
+                BorderBrush="#DDE4EE"
+                BorderThickness="0,0,0,1"
+                Padding="28,18">
+            <Grid ColumnDefinitions="Auto,*,Auto"
+                  ColumnSpacing="16">
+                <Border Width="44"
+                        Height="44"
+                        CornerRadius="8"
+                        Background="#0F766E">
+                    <TextBlock Text="CS"
+                               Foreground="White"
+                               FontSize="17"
+                               FontWeight="SemiBold"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"/>
+                </Border>
+
+                <StackPanel Grid.Column="1"
+                            VerticalAlignment="Center"
+                            Spacing="2">
+                    <TextBlock Text="{Binding AppName}"
+                               FontSize="18"
+                               FontWeight="SemiBold"
+                               Foreground="#18212F"/>
+                    <TextBlock Text="{Binding StatusText}"
+                               FontSize="13"
+                               Foreground="#64748B"/>
+                </StackPanel>
+
+                <Border Grid.Column="2"
+                        VerticalAlignment="Center"
+                        Padding="12,7"
+                        CornerRadius="6"
+                        Background="#E6F5F2"
+                        BorderBrush="#9BD8CE"
+                        BorderThickness="1">
+                    <TextBlock Text="Protected session"
+                               FontSize="13"
+                               FontWeight="Medium"
+                               Foreground="#0F766E"/>
+                </Border>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1"
+              ColumnDefinitions="1.15*,0.85*"
+              ColumnSpacing="36"
+              Margin="44,38,44,44">
+            <StackPanel VerticalAlignment="Center"
+                        Spacing="24">
+                <StackPanel Spacing="12">
+                    <TextBlock Text="Welcome"
+                               FontSize="15"
+                               FontWeight="SemiBold"
+                               Foreground="#0F766E"/>
+                    <TextBlock Text="{Binding AppName}"
+                               FontSize="42"
+                               FontWeight="Bold"
+                               Foreground="#111827"
+                               TextWrapping="Wrap"
+                               MaxWidth="520"/>
+                    <TextBlock Text="{Binding Tagline}"
+                               FontSize="18"
+                               LineHeight="27"
+                               Foreground="#475569"
+                               TextWrapping="Wrap"
+                               MaxWidth="560"/>
+                </StackPanel>
+
+                <Grid ColumnDefinitions="*,*"
+                      RowDefinitions="Auto,Auto"
+                      ColumnSpacing="14"
+                      RowSpacing="14"
+                      MaxWidth="610">
+                    <Border CornerRadius="8"
+                            Padding="18"
+                            Background="#FFFFFF"
+                            BorderBrush="#DDE4EE"
+                            BorderThickness="1">
+                        <StackPanel Spacing="6">
+                            <TextBlock Text="Phishing"
+                                       FontSize="15"
+                                       FontWeight="SemiBold"
+                                       Foreground="#18212F"/>
+                            <TextBlock Text="Spot suspicious links, urgent wording, and fake sign-in pages."
+                                       FontSize="13"
+                                       LineHeight="19"
+                                       TextWrapping="Wrap"
+                                       Foreground="#64748B"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Grid.Column="1"
+                            CornerRadius="8"
+                            Padding="18"
+                            Background="#FFFFFF"
+                            BorderBrush="#DDE4EE"
+                            BorderThickness="1">
+                        <StackPanel Spacing="6">
+                            <TextBlock Text="Passwords"
+                                       FontSize="15"
+                                       FontWeight="SemiBold"
+                                       Foreground="#18212F"/>
+                            <TextBlock Text="Build stronger account habits with clear, direct advice."
+                                       FontSize="13"
+                                       LineHeight="19"
+                                       TextWrapping="Wrap"
+                                       Foreground="#64748B"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Grid.Row="1"
+                            CornerRadius="8"
+                            Padding="18"
+                            Background="#FFFFFF"
+                            BorderBrush="#DDE4EE"
+                            BorderThickness="1">
+                        <StackPanel Spacing="6">
+                            <TextBlock Text="Scams"
+                                       FontSize="15"
+                                       FontWeight="SemiBold"
+                                       Foreground="#18212F"/>
+                            <TextBlock Text="Get practical checks before responding to risky messages."
+                                       FontSize="13"
+                                       LineHeight="19"
+                                       TextWrapping="Wrap"
+                                       Foreground="#64748B"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Grid.Row="1"
+                            Grid.Column="1"
+                            CornerRadius="8"
+                            Padding="18"
+                            Background="#FFFFFF"
+                            BorderBrush="#DDE4EE"
+                            BorderThickness="1">
+                        <StackPanel Spacing="6">
+                            <TextBlock Text="Privacy"
+                                       FontSize="15"
+                                       FontWeight="SemiBold"
+                                       Foreground="#18212F"/>
+                            <TextBlock Text="Understand what to share, what to avoid, and when to pause."
+                                       FontSize="13"
+                                       LineHeight="19"
+                                       TextWrapping="Wrap"
+                                       Foreground="#64748B"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </StackPanel>
+
+            <Border Grid.Column="1"
+                    CornerRadius="8"
+                    Padding="26"
+                    Background="#FFFFFF"
+                    BorderBrush="#DDE4EE"
+                    BorderThickness="1"
+                    BoxShadow="0 18 36 0 #190F172A"
+                    VerticalAlignment="Center">
+                <StackPanel Spacing="22">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="Start a safer conversation"
+                                   FontSize="22"
+                                   FontWeight="SemiBold"
+                                   Foreground="#18212F"
+                                   TextWrapping="Wrap"/>
+                        <TextBlock Text="Ask about a suspicious email, password reset, online payment, scam message, or any cyber safety concern."
+                                   FontSize="14"
+                                   LineHeight="21"
+                                   Foreground="#64748B"
+                                   TextWrapping="Wrap"/>
+                    </StackPanel>
+
+                    <Border CornerRadius="8"
+                            Padding="18"
+                            Background="#F8FAFC"
+                            BorderBrush="#E2E8F0"
+                            BorderThickness="1">
+                        <StackPanel Spacing="12">
+                            <Grid ColumnDefinitions="Auto,*"
+                                  ColumnSpacing="10">
+                                <Ellipse Width="10"
+                                         Height="10"
+                                         Fill="#14B8A6"
+                                         VerticalAlignment="Center"/>
+                                <TextBlock Grid.Column="1"
+                                           Text="Knowledge base loaded"
+                                           FontSize="14"
+                                           Foreground="#334155"/>
+                            </Grid>
+                            <Grid ColumnDefinitions="Auto,*"
+                                  ColumnSpacing="10">
+                                <Ellipse Width="10"
+                                         Height="10"
+                                         Fill="#14B8A6"
+                                         VerticalAlignment="Center"/>
+                                <TextBlock Grid.Column="1"
+                                           Text="Conversation flow initialized"
+                                           FontSize="14"
+                                           Foreground="#334155"/>
+                            </Grid>
+                            <Grid ColumnDefinitions="Auto,*"
+                                  ColumnSpacing="10">
+                                <Ellipse Width="10"
+                                         Height="10"
+                                         Fill="#14B8A6"
+                                         VerticalAlignment="Center"/>
+                                <TextBlock Grid.Column="1"
+                                           Text="Guided responses available"
+                                           FontSize="14"
+                                           Foreground="#334155"/>
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <Button HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Center"
+                            Padding="18,13"
+                            CornerRadius="7"
+                            Background="#0F766E"
+                            Foreground="White"
+                            FontSize="15"
+                            FontWeight="SemiBold"
+                            Command="{Binding BeginChatCommand}"
+                            Content="Begin chat"/>
+
+                    <TextBlock Text="Tip: describe what happened in plain language. The assistant will help you decide the next safe step."
+                               FontSize="12"
+                               LineHeight="18"
+                               Foreground="#64748B"
+                               TextWrapping="Wrap"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

@@ -1,0 +1,15 @@
+{
+    "defaultWindowWidth": 70,
+    "defaultWindowHeight": 20,
+    "minWindowWidth": 40,
+    "minWindowHeight": 10,
+    "theme": {
+        "primaryBorder": "#5FAFAF",
+        "botMessage": "#0000AF",
+        "userMessage": "#D7AF00",
+        "timestamp": "#875FD7",
+        "error": "#AF0000",
+        "accent": "#00FFFF",
+        "muted": "#585858"
+    }
+}

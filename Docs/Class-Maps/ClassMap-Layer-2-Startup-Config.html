@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Class Map — Layer 2: Startup &amp; Configuration</title>
+<link rel="stylesheet" href="./classmap.css">
+<style>
+.hdr-eye { color: var(--teal) !important; }
+.bc-dot.active { background: var(--teal) !important; border-color: var(--teal) !important; }
+
+/* Row: Program → AppRunner */
+.row-boot {
+  display: grid;
+  grid-template-columns: 200px 44px 1fr;
+  align-items: start;
+  margin-bottom: 20px;
+}
+
+/* AppRunner fans out to 5 things below it.
+   We'll use a big grid for the detail section. */
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.detail-grid-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+/* Composed runtime box is full width */
+.runtime-box {
+  display: grid;
+  grid-template-columns: 1fr 44px 220px;
+  gap: 0;
+  align-items: start;
+  margin-top: 12px;
+}
+
+/* flow: validators side-by-side, connected */
+.val-flow {
+  display: grid;
+  grid-template-columns: 1fr 44px 1fr;
+  align-items: start;
+  gap: 0;
+}
+.svc-flow {
+  display: grid;
+  grid-template-columns: 1fr 44px 1fr;
+  align-items: start;
+  gap: 0;
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <nav class="topnav">
+    <a href="./ClassMap-Layer-1-Overview.html">← Layer 1</a>
+    <div class="breadcrumb">
+      <div class="bc-dot">1</div><div class="bc-line"></div>
+      <div class="bc-dot active">2</div><div class="bc-line"></div>
+      <div class="bc-dot">3</div><div class="bc-line"></div>
+      <div class="bc-dot">4</div>
+    </div>
+    <a href="./ClassMap-Layer-3-Core-Conversation.html">Layer 3 →</a>
+  </nav>
+
+  <div class="hdr">
+    <div class="hdr-eye">Layer 2 of 4</div>
+    <h1>Startup &amp; Configuration</h1>
+    <p>How the application assembles itself before chat begins — DI entry point, configuration loading, validation gating, and runtime object composition.</p>
+  </div>
+
+  <!-- ── Boot entry ── -->
+  <div class="divider">
+    <div class="divider-line"></div>
+    <span class="divider-label">Boot entry</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <div class="row-boot">
+    <div class="card ca">
+      <span class="card-tag">Boot · Entry Point</span>
+      <h3>Program</h3>
+      <p>Creates the host builder, registers services, and resolves <code>AppRunner</code> from the DI container.</p>
+    </div>
+    <div class="arr-cell"><div class="arr-inner"><div class="arr-shaft"></div><div class="arr-tip"></div></div></div>
+    <div class="card ct">
+      <span class="card-tag">Startup · Orchestrator</span>
+      <h3>AppRunner</h3>
+      <p>Drives the full startup sequence: resolves file paths via <code>PathsOptions</code>, loads typed config models, runs validators, composes the runtime object graph, and launches the app surface.</p>
+    </div>
+  </div>
+
+  <!-- ── Configuration loading ── -->
+  <div class="divider">
+    <div class="divider-line"></div>
+    <span class="divider-label">Configuration loading</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <div class="detail-grid">
+
+    <div class="card ct">
+      <span class="card-tag">Config · Path Resolution</span>
+      <h3>PathsOptions + ConfigNames</h3>
+      <p>Stores the named file paths used to locate prompt, chatbot, and display configuration on disk.</p>
+    </div>
+
+    <div class="card ct">
+      <span class="card-tag">Config · Interface</span>
+      <h3>IConfigLoader</h3>
+      <p>Abstraction for loading a JSON config model from a given file path. Enables testable config loading.</p>
+    </div>
+
+    <div class="card ct">
+      <span class="card-tag">Config · Implementation</span>
+      <h3>ConfigLoader</h3>
+      <p>Resolves paths against the content root and deserialises the file into a strongly typed model.</p>
+    </div>
+
+  </div>
+
+  <div class="detail-grid-bottom">
+
+    <div class="card ct" style="grid-column: span 3;">
+      <span class="card-tag">Config · Typed Models</span>
+      <h3>PromptConfig &nbsp;·&nbsp; ChatbotConfig &nbsp;·&nbsp; DisplayConfig</h3>
+      <p>Deserialised configuration objects that control intent patterns, chatbot identity text, startup screen content, and theme data. Passed through validators before use.</p>
+    </div>
+
+  </div>
+
+  <!-- ── Validation ── -->
+  <div class="divider">
+    <div class="divider-line"></div>
+    <span class="divider-label">Validation — gates startup on correct configuration</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <div class="val-flow">
+    <div class="card ct">
+      <span class="card-tag">Validation · Contract</span>
+      <h3>IConfigValidator&lt;T&gt;</h3>
+      <p>Generic validator interface. <code>AppRunner</code> calls each validator before composing the runtime. Any failure halts startup with a clear error.</p>
+    </div>
+    <div class="arr-cell"><div class="arr-inner"><div class="arr-shaft"></div><div class="arr-tip"></div></div></div>
+    <div class="card ct">
+      <span class="card-tag">Validation · Implementations</span>
+      <h3>PromptValidator &nbsp;·&nbsp; ChatbotValidator &nbsp;·&nbsp; DisplayValidator</h3>
+      <p>Concrete rules for each config model — validates intent patterns, required messages, startup content completeness, and display settings.</p>
+    </div>
+  </div>
+
+  <!-- ── Services ── -->
+  <div class="divider">
+    <div class="divider-line"></div>
+    <span class="divider-label">Runtime services</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <div class="svc-flow">
+    <div class="card cg">
+      <span class="card-tag">Services · Abstractions</span>
+      <h3>IClock &nbsp;·&nbsp; IRandomProvider</h3>
+      <p>Service interfaces injected into matching logic to support time-based responses and random response selection. Easily replaced in tests.</p>
+    </div>
+    <div class="arr-cell"><div class="arr-inner"><div class="arr-shaft"></div><div class="arr-tip"></div></div></div>
+    <div class="card cg">
+      <span class="card-tag">Services · Default Implementations</span>
+      <h3>SystemClock &nbsp;·&nbsp; SystemRandomProvider</h3>
+      <p>Production implementations registered with the DI host. Delegate to <code>DateTime.UtcNow</code> and <code>System.Random</code> respectively.</p>
+    </div>
+  </div>
+
+  <!-- ── Composed runtime ── -->
+  <div class="divider">
+    <div class="divider-line"></div>
+    <span class="divider-label">Composed runtime — object graph built by AppRunner</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <div class="card cb" style="padding: 16px 20px;">
+    <span class="card-tag">Runtime · Full Object Graph</span>
+    <h3>PromptMatcher &nbsp;·&nbsp; User &nbsp;·&nbsp; Chatbot &nbsp;·&nbsp; ChatbotContext &nbsp;·&nbsp; TuiOutputSink &nbsp;·&nbsp; ChatWindow &nbsp;·&nbsp; Session &nbsp;·&nbsp; TerminalGuiChatApp</h3>
+    <p style="margin-top:6px;">All runtime objects are instantiated and wired together by <code>AppRunner</code> after successful validation. <code>TerminalGuiChatApp</code> is the final entry point handed execution.</p>
+  </div>
+
+  <!-- Legend -->
+  <div class="legend">
+    <div class="legend-item"><div class="l-pip" style="background:var(--amber)"></div>Boot</div>
+    <div class="legend-item"><div class="l-pip" style="background:var(--teal)"></div>Configuration &amp; Validation</div>
+    <div class="legend-item"><div class="l-pip" style="background:var(--green)"></div>Services</div>
+    <div class="legend-item"><div class="l-pip" style="background:var(--blue)"></div>Composed Runtime</div>
+  </div>
+
+</div>
+</body>
+</html>

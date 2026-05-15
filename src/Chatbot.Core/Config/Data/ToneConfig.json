@@ -1,0 +1,150 @@
+{
+  "defaultTone": "Neutral",
+  "toneOpeners": {
+    "Neutral": [
+      ""
+    ],
+    "Worried": [
+      "I know that can feel stressful. ",
+      "That is worrying, but there are clear steps you can take. "
+    ],
+    "Confused": [
+      "No problem, let me make it simpler. ",
+      "That can be confusing, so here is the short version. "
+    ],
+    "Frustrated": [
+      "I get why that would be frustrating. ",
+      "Let's slow it down and focus on the safest next step. "
+    ],
+    "Urgent": [
+      "First, pause and avoid clicking anything else. ",
+      "Act carefully and start with the safest step. "
+    ],
+    "Calm": [
+      "Good question. ",
+      "Here is the practical version. "
+    ]
+  },
+  "templates": {
+    "ProblemAcknowledged": {
+      "Neutral": [
+        "I can help with {title}. {actionPrompt}"
+      ],
+      "Worried": [
+        "That sounds stressful. I can help you work through {title}. {actionPrompt}"
+      ],
+      "Confused": [
+        "No problem, we can work through {title} step by step. {actionPrompt}"
+      ],
+      "Frustrated": [
+        "That is frustrating, but there are clear steps for {title}. {actionPrompt}"
+      ],
+      "Urgent": [
+        "Pause before doing anything else. I can help with {title}. {actionPrompt}"
+      ],
+      "Calm": [
+        "I can explain {title} and the safest next steps. {actionPrompt}"
+      ]
+    },
+    "ActionSteps": {
+      "Neutral": [
+        "Here are the recommended steps:"
+      ],
+      "Worried": [
+        "I know this can feel stressful, but start with these steps:"
+      ],
+      "Confused": [
+        "Here is the simple step-by-step version:"
+      ],
+      "Frustrated": [
+        "Let's focus on what you can control first:"
+      ],
+      "Urgent": [
+        "Start with these steps now:"
+      ],
+      "Calm": [
+        "These are the best practical steps:"
+      ]
+    },
+    "FollowUpActionSteps": {
+      "Neutral": [
+        "Based on what you mentioned earlier about {title}, here are the next steps:"
+      ],
+      "Worried": [
+        "Since you mentioned {title}, here are the safest steps to take now:"
+      ],
+      "Confused": [
+        "Since we were talking about {title}, here is what to do next:"
+      ],
+      "Frustrated": [
+        "Since this is about {title}, focus on these steps first:"
+      ],
+      "Urgent": [
+        "Since you mentioned {title}, start with these steps now:"
+      ],
+      "Calm": [
+        "Following up on {title}, these are the useful next steps:"
+      ]
+    },
+    "ConsentAccepted": {
+      "Neutral": [
+        "Sure. Here are the steps:"
+      ],
+      "Worried": [
+        "Absolutely. Take it one step at a time:"
+      ],
+      "Confused": [
+        "Sure. I will keep it simple:"
+      ],
+      "Frustrated": [
+        "Yes. Let's focus on the fix:"
+      ],
+      "Urgent": [
+        "Yes. Start here:"
+      ],
+      "Calm": [
+        "Sure. Here is the practical checklist:"
+      ]
+    },
+    "ConsentDeclined": {
+      "Neutral": [
+        "No problem. I will keep that context in mind if you want to come back to it."
+      ],
+      "Worried": [
+        "No problem. If you decide you want steps, I can pick this back up."
+      ],
+      "Confused": [
+        "No problem. We can return to it whenever you want."
+      ],
+      "Frustrated": [
+        "No problem. We can leave it there for now."
+      ],
+      "Urgent": [
+        "No problem. If the situation becomes urgent, ask me for the next steps."
+      ],
+      "Calm": [
+        "No problem. I will keep the context for later."
+      ]
+    },
+    "MemoryReference": {
+      "Neutral": [
+        "Since you mentioned {fact}, "
+      ],
+      "Worried": [
+        "Since you mentioned {fact}, and I know this may feel stressful, "
+      ],
+      "Confused": [
+        "Since you mentioned {fact}, the simple version is this: "
+      ],
+      "Frustrated": [
+        "Since you mentioned {fact}, focus on the part you can control: "
+      ],
+      "Urgent": [
+        "Since you mentioned {fact}, treat this as time-sensitive: "
+      ],
+      "Calm": [
+        "Since you mentioned {fact}, "
+      ]
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "problemDisclosurePhrases": [
+    "i got hacked",
+    "i have been hacked",
+    "i've been hacked",
+    "my account was hacked",
+    "someone got into my account",
+    "someone logged into my account",
+    "my account is compromised",
+    "i clicked a suspicious link",
+    "i clicked the link",
+    "i entered my password",
+    "i gave them my password",
+    "i shared my code",
+    "i sent them the code",
+    "my phone was stolen",
+    "i lost my phone",
+    "i think i have a virus",
+    "my files are encrypted",
+    "i got a scam message",
+    "i received a suspicious email",
+    "i opened an attachment"
+  ],
+  "helpRequestPhrases": [
+    "what should i do",
+    "what do i do",
+    "what should i do now",
+    "what do i do now",
+    "what now",
+    "what next",
+    "how do i fix it",
+    "how can i fix it",
+    "help me",
+    "can you help",
+    "what are the steps",
+    "give me steps",
+    "tell me what to do",
+    "is there anything i can do"
+  ],
+  "affirmativePhrases": [
+    "yes",
+    "yeah",
+    "yep",
+    "please",
+    "yes please",
+    "sure",
+    "ok",
+    "okay",
+    "show me",
+    "go ahead",
+    "help",
+    "help me"
+  ],
+  "negativePhrases": [
+    "no",
+    "no thanks",
+    "not now",
+    "later",
+    "stop",
+    "leave it",
+    "never mind",
+    "nevermind"
+  ],
+  "followUpPhrases": [
+    "what about that",
+    "what about it",
+    "what now",
+    "what should i do now",
+    "what do i do now",
+    "is that bad",
+    "is it bad",
+    "how do i stop it",
+    "how do i fix it",
+    "what does that mean",
+    "can you explain that",
+    "tell me more",
+    "and then",
+    "next step"
+  ],
+  "memorySummaryPhrases": [
+    "what do you know about me",
+    "who am i",
+    "what have you learnt",
+    "what have you learned",
+    "what did you learn about me",
+    "what did you learn",
+    "what do you remember about me",
+    "what have you remembered",
+    "what do you know",
+    "tell me what you know about me",
+    "tell me what you remember about me",
+    "summarize what you know about me",
+    "show my info",
+    "show my information",
+    "what information do you have about me"
+  ],
+  "memoryExtractionPatterns": [
+    {
+      "key": "UserName",
+      "pattern": "\\b(?:my name is|call me|you can call me)\\s+([A-Za-z][A-Za-z'-]{1,30})\\b"
+    },
+    {
+      "key": "EmailProvider",
+      "pattern": "\\b(?:i use|my email is on|my email provider is)\\s+(gmail|outlook|yahoo|icloud|protonmail|hotmail)\\b"
+    },
+    {
+      "key": "ClickedSuspiciousLink",
+      "pattern": "\\b(?:i clicked|clicked)\\s+(?:a|the)?\\s*(?:suspicious|weird|strange)?\\s*link\\b"
+    },
+    {
+      "key": "EnteredPassword",
+      "pattern": "\\b(?:i entered|entered|gave|shared)\\s+(?:my\\s+)?password\\b"
+    },
+    {
+      "key": "SharedCode",
+      "pattern": "\\b(?:i shared|shared|sent|gave)\\s+(?:them\\s+)?(?:the\\s+)?(?:code|otp|one-time password|verification code)\\b"
+    },
+    {
+      "key": "LostDevice",
+      "pattern": "\\b(?:lost|stolen|missing)\\s+(?:my\\s+)?(?:phone|laptop|device)\\b"
+    }
+  ],
+  "pendingIssue": {
+    "enabled": true,
+    "expiresAfterTurns": 3,
+    "minimumResponseScore": 4
+  },
+  "compositeResponse": {
+    "enabled": true,
+    "maximumResponses": 3,
+    "minimumScore": 4,
+    "secondaryResponseMinimumScore": 3,
+    "secondaryWithinTopScore": 3
+  }
+}

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Content reference: JSON configuration files are copied to the output directory for runtime loading by ConfigLoader. -->
+    <Content Include="Config/Data/*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Response refactor is in progress and not part of the current release build. -->
+    <Compile Remove="Conversation/Response/**/*.cs" />
+  </ItemGroup>
+</Project>

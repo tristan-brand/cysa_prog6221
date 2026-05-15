@@ -1,0 +1,192 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:Chatbot.Avalonia.ViewModels"
+             x:Class="Chatbot.Avalonia.Views.ChatView"
+             x:DataType="vm:ChatViewModel">
+    <Grid RowDefinitions="Auto,*,Auto"
+          Background="#F6F8FB">
+        <Border Grid.Row="0"
+                Background="#FFFFFF"
+                BorderBrush="#DDE4EE"
+                BorderThickness="0,0,0,1"
+                Padding="24,16">
+            <Grid ColumnDefinitions="Auto,*,Auto"
+                  ColumnSpacing="14">
+                <Border Width="42"
+                        Height="42"
+                        CornerRadius="8"
+                        Background="#0F766E">
+                    <TextBlock Text="CS"
+                               Foreground="White"
+                               FontSize="16"
+                               FontWeight="SemiBold"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"/>
+                </Border>
+
+                <StackPanel Grid.Column="1"
+                            VerticalAlignment="Center"
+                            Spacing="2">
+                    <TextBlock Text="{Binding ConversationTitle}"
+                               FontSize="18"
+                               FontWeight="SemiBold"
+                               Foreground="#18212F"/>
+                    <TextBlock Text="Ask a question and get practical next steps."
+                               FontSize="13"
+                               Foreground="#64748B"/>
+                </StackPanel>
+
+                <Border Grid.Column="2"
+                        VerticalAlignment="Center"
+                        Padding="11,7"
+                        CornerRadius="6"
+                        Background="#E6F5F2"
+                        BorderBrush="#9BD8CE"
+                        BorderThickness="1">
+                    <StackPanel Orientation="Horizontal"
+                                Spacing="8">
+                        <Ellipse Width="8"
+                                 Height="8"
+                                 Fill="#14B8A6"
+                                 VerticalAlignment="Center"/>
+                        <TextBlock Text="{Binding ConversationStatus}"
+                                   FontSize="13"
+                                   FontWeight="Medium"
+                                   Foreground="#0F766E"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1"
+              ColumnDefinitions="*,260"
+              ColumnSpacing="22"
+              Margin="24,22">
+            <Border CornerRadius="8"
+                    Background="#FFFFFF"
+                    BorderBrush="#DDE4EE"
+                    BorderThickness="1">
+                <ScrollViewer Padding="22"
+                              VerticalScrollBarVisibility="Auto">
+                    <ItemsControl ItemsSource="{Binding Messages}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="vm:ChatMessageViewModel">
+                                <Grid ColumnDefinitions="Auto,*"
+                                      ColumnSpacing="12"
+                                      Margin="0,0,0,16">
+                                    <Border Width="36"
+                                            Height="36"
+                                            CornerRadius="8"
+                                            Background="#E6F5F2"
+                                            VerticalAlignment="Top">
+                                        <TextBlock Text="{Binding Initials}"
+                                                   Foreground="#0F766E"
+                                                   FontSize="12"
+                                                   FontWeight="SemiBold"
+                                                   HorizontalAlignment="Center"
+                                                   VerticalAlignment="Center"/>
+                                    </Border>
+
+                                    <Border Grid.Column="1"
+                                            MaxWidth="620"
+                                            CornerRadius="8"
+                                            Padding="16,13"
+                                            Background="{Binding BubbleBackground}"
+                                            BorderBrush="#E2E8F0"
+                                            BorderThickness="1">
+                                        <StackPanel Spacing="6">
+                                            <TextBlock Text="{Binding SenderName}"
+                                                       FontSize="12"
+                                                       FontWeight="SemiBold"
+                                                       Foreground="{Binding MetaForeground}"/>
+                                            <TextBlock Text="{Binding Body}"
+                                                       FontSize="14"
+                                                       LineHeight="21"
+                                                       TextWrapping="Wrap"
+                                                       Foreground="{Binding BubbleForeground}"/>
+                                        </StackPanel>
+                                    </Border>
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+            </Border>
+
+            <StackPanel Grid.Column="1"
+                        Spacing="14">
+                <Border CornerRadius="8"
+                        Background="#FFFFFF"
+                        BorderBrush="#DDE4EE"
+                        BorderThickness="1"
+                        Padding="18">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="Quick topics"
+                                   FontSize="16"
+                                   FontWeight="SemiBold"
+                                   Foreground="#18212F"/>
+                        <TextBlock Text="Phishing emails"
+                                   FontSize="13"
+                                   Foreground="#475569"/>
+                        <TextBlock Text="Password resets"
+                                   FontSize="13"
+                                   Foreground="#475569"/>
+                        <TextBlock Text="Suspicious links"
+                                   FontSize="13"
+                                   Foreground="#475569"/>
+                        <TextBlock Text="Public Wi-Fi"
+                                   FontSize="13"
+                                   Foreground="#475569"/>
+                        <TextBlock Text="OTP and scam messages"
+                                   FontSize="13"
+                                   Foreground="#475569"/>
+                    </StackPanel>
+                </Border>
+
+                <Border CornerRadius="8"
+                        Background="#FFFFFF"
+                        BorderBrush="#DDE4EE"
+                        BorderThickness="1"
+                        Padding="18">
+                    <StackPanel Spacing="8">
+                        <TextBlock Text="Safe chat habits"
+                                   FontSize="16"
+                                   FontWeight="SemiBold"
+                                   Foreground="#18212F"/>
+                        <TextBlock Text="Avoid entering real passwords, banking PINs, OTPs, or identity numbers into the chat."
+                                   FontSize="13"
+                                   LineHeight="19"
+                                   TextWrapping="Wrap"
+                                   Foreground="#64748B"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Grid>
+
+        <Border Grid.Row="2"
+                Background="#FFFFFF"
+                BorderBrush="#DDE4EE"
+                BorderThickness="0,1,0,0"
+                Padding="24,18">
+            <Grid ColumnDefinitions="*,Auto"
+                  ColumnSpacing="12">
+                <TextBox Text="{Binding DraftMessage, Mode=TwoWay}"
+                         PlaceholderText="{Binding MessagePlaceholder}"
+                         MinHeight="46"
+                         FontSize="14"
+                         Padding="14,12"
+                         TextWrapping="Wrap"/>
+
+                <Button Grid.Column="1"
+                        Command="{Binding SendMessageCommand}"
+                        Padding="22,12"
+                        CornerRadius="7"
+                        Background="#0F766E"
+                        Foreground="White"
+                        FontSize="14"
+                        FontWeight="SemiBold"
+                        Content="Send"/>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

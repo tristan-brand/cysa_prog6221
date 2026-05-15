@@ -1,0 +1,81 @@
+{
+  "defaultSentiment": "Neutral",
+  "minimumScore": 3,
+  "sentiments": [
+    {
+      "name": "Worried",
+      "weight": 3,
+      "phrases": [
+        "worried",
+        "scared",
+        "afraid",
+        "stressed",
+        "panicking",
+        "nervous",
+        "anxious",
+        "freaking out",
+        "i am scared",
+        "i'm scared",
+        "i am worried",
+        "i'm worried"
+      ]
+    },
+    {
+      "name": "Confused",
+      "weight": 3,
+      "phrases": [
+        "confused",
+        "don't understand",
+        "do not understand",
+        "not sure",
+        "what does this mean",
+        "i don't get it",
+        "i do not get it",
+        "i'm lost",
+        "i am lost",
+        "explain that",
+        "make it simple"
+      ]
+    },
+    {
+      "name": "Frustrated",
+      "weight": 3,
+      "phrases": [
+        "annoyed",
+        "angry",
+        "frustrated",
+        "this is stupid",
+        "this is annoying",
+        "i hate this",
+        "why is this happening",
+        "nothing is working"
+      ]
+    },
+    {
+      "name": "Urgent",
+      "weight": 4,
+      "phrases": [
+        "right now",
+        "urgent",
+        "asap",
+        "immediately",
+        "need help now",
+        "help me now",
+        "quickly",
+        "emergency",
+        "as soon as possible"
+      ]
+    },
+    {
+      "name": "Calm",
+      "weight": 2,
+      "phrases": [
+        "just curious",
+        "wondering",
+        "can you explain",
+        "i want to learn",
+        "for future reference"
+      ]
+    }
+  ]
+}

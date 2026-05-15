@@ -1,0 +1,2364 @@
+{
+  "keywords": [
+    {
+      "text": "hello",
+      "aliases": [
+        "hi",
+        "hey",
+        "hiya",
+        "heya",
+        "howdy"
+      ],
+      "category": "SmallTalk",
+      "links": [
+        {
+          "responseId": "smalltalk_greeting",
+          "weight": 7
+        }
+      ],
+      "matchRole": "ConversationControl"
+    },
+    {
+      "text": "greetings",
+      "aliases": [
+        "greeting",
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "category": "SmallTalk",
+      "links": [
+        {
+          "responseId": "smalltalk_greeting",
+          "weight": 6
+        }
+      ],
+      "matchRole": "ConversationControl"
+    },
+    {
+      "text": "thanks",
+      "aliases": [
+        "thank",
+        "thankyou",
+        "thx",
+        "ty"
+      ],
+      "category": "SmallTalk",
+      "links": [
+        {
+          "responseId": "smalltalk_gratitude",
+          "weight": 7
+        }
+      ],
+      "matchRole": "ConversationControl"
+    },
+    {
+      "text": "appreciate",
+      "aliases": [
+        "appreciated",
+        "appreciation",
+        "grateful"
+      ],
+      "category": "SmallTalk",
+      "links": [
+        {
+          "responseId": "smalltalk_gratitude",
+          "weight": 6
+        }
+      ],
+      "matchRole": "ConversationControl"
+    },
+    {
+      "text": "2fa",
+      "aliases": [
+        "two factor authentication",
+        "two-step verification",
+        "two step verification"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_setup",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "abuse",
+      "aliases": [],
+      "category": "OnlineWellbeing",
+      "links": [
+        {
+          "responseId": "cyberbullying_reporting",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "account",
+      "aliases": [
+        "profile",
+        "user account",
+        "online account"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "account_recovery",
+          "weight": 3
+        },
+        {
+          "responseId": "banking_safety",
+          "weight": 3
+        },
+        {
+          "responseId": "incident_response",
+          "weight": 3
+        },
+        {
+          "responseId": "password_reset",
+          "weight": 3
+        },
+        {
+          "responseId": "password_reuse",
+          "weight": 3
+        },
+        {
+          "responseId": "phishing_urgency",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "activity",
+      "aliases": [
+        "account activity",
+        "recent activity",
+        "login activity"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_reset",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "address",
+      "aliases": [
+        "web address",
+        "site address",
+        "url address"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "privacy_personal_info",
+          "weight": 3
+        },
+        {
+          "responseId": "safe_browsing_urls",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "alert",
+      "aliases": [
+        "notification",
+        "warning",
+        "account alert"
+      ],
+      "category": "OnlineTransactionSafety",
+      "links": [
+        {
+          "responseId": "banking_safety",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "antivirus",
+      "aliases": [
+        "anti virus",
+        "security software",
+        "defender"
+      ],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "antivirus_malware",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "app",
+      "aliases": [
+        "application",
+        "mobile app",
+        "program"
+      ],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_app_permissions",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "approval",
+      "aliases": [
+        "approve",
+        "approval request",
+        "login approval"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_push_fatigue",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "attachment",
+      "aliases": [
+        "attached file",
+        "email attachment",
+        "attachment file"
+      ],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_attachments",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "authenticator",
+      "aliases": [
+        "authenticator app",
+        "authentication app",
+        "code app"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_setup",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "auto join",
+      "aliases": [
+        "auto-connect",
+        "automatic connection",
+        "auto connect"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "public_wifi",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "backup",
+      "aliases": [
+        "backups",
+        "backed up",
+        "file backup"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "data_backup",
+          "weight": 4
+        },
+        {
+          "responseId": "ransomware_awareness",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "backup codes",
+      "aliases": [
+        "recovery codes",
+        "backup code",
+        "recovery code"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_setup",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "bank",
+      "aliases": [
+        "bank account",
+        "banking app",
+        "financial institution"
+      ],
+      "category": "OnlineTransactionSafety",
+      "links": [
+        {
+          "responseId": "banking_safety",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "banking",
+      "aliases": [
+        "online banking",
+        "bank account",
+        "bank app"
+      ],
+      "category": "OnlineTransactionSafety",
+      "links": [
+        {
+          "responseId": "banking_safety",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "biometric",
+      "aliases": [
+        "fingerprint",
+        "face unlock",
+        "face id"
+      ],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_device_lock",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "birthday",
+      "aliases": [
+        "date of birth",
+        "birth date",
+        "dob"
+      ],
+      "category": "PrivacySafety",
+      "links": [
+        {
+          "responseId": "privacy_personal_info",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "block",
+      "aliases": [],
+      "category": "OnlineWellbeing",
+      "links": [
+        {
+          "responseId": "cyberbullying_reporting",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "breach",
+      "aliases": [
+        "data breach",
+        "leak",
+        "compromise"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "incident_response",
+          "weight": 3
+        },
+        {
+          "responseId": "password_reuse",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "browser",
+      "aliases": [
+        "web browser",
+        "chrome",
+        "edge"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "safe_browsing_urls",
+          "weight": 3
+        },
+        {
+          "responseId": "software_updates",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "browser warning",
+      "aliases": [
+        "security warning",
+        "certificate warning",
+        "unsafe site warning"
+      ],
+      "category": "SafeBrowsing",
+      "links": [
+        {
+          "responseId": "safe_browsing_https",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "camera",
+      "aliases": [
+        "webcam",
+        "phone camera",
+        "device camera"
+      ],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_app_permissions",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "card",
+      "aliases": [
+        "credit card",
+        "debit card",
+        "bank card"
+      ],
+      "category": "OnlineTransactionSafety",
+      "links": [
+        {
+          "responseId": "online_shopping",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "certificate",
+      "aliases": [
+        "ssl certificate",
+        "tls certificate",
+        "site certificate"
+      ],
+      "category": "SafeBrowsing",
+      "links": [
+        {
+          "responseId": "safe_browsing_https",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "closure",
+      "aliases": [
+        "account closure",
+        "account closed",
+        "locked account"
+      ],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_urgency",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "cloud",
+      "aliases": [
+        "cloud storage",
+        "online storage",
+        "onedrive"
+      ],
+      "category": "DataProtection",
+      "links": [
+        {
+          "responseId": "data_backup",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "code",
+      "aliases": [
+        "pin code",
+        "security code",
+        "login code"
+      ],
+      "category": "AccountSafety",
+      "links": [
+        {
+          "responseId": "otp_codes",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "complexity",
+      "aliases": [
+        "complex",
+        "special characters",
+        "symbols"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_strong_creation",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "compromised",
+      "aliases": [
+        "taken over",
+        "stolen account",
+        "unauthorized access"
+      ],
+      "category": "IncidentResponse",
+      "links": [
+        {
+          "responseId": "incident_response",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "cyberbullying",
+      "aliases": [],
+      "category": "OnlineWellbeing",
+      "links": [
+        {
+          "responseId": "cyberbullying_reporting",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "deal",
+      "aliases": [
+        "discount",
+        "special offer",
+        "too good to be true"
+      ],
+      "category": "OnlineTransactionSafety",
+      "links": [
+        {
+          "responseId": "online_shopping",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "delivery",
+      "aliases": [],
+      "category": "ScamAwareness",
+      "links": [
+        {
+          "responseId": "scam_messages",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "deny",
+      "aliases": [
+        "reject",
+        "do not approve",
+        "decline"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_push_fatigue",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "document",
+      "aliases": [
+        "document file",
+        "pdf",
+        "word document"
+      ],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_attachments",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "domain",
+      "aliases": [
+        "website domain",
+        "site name",
+        "web domain"
+      ],
+      "category": "SafeBrowsing",
+      "links": [
+        {
+          "responseId": "safe_browsing_urls",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "download",
+      "aliases": [
+        "downloaded file",
+        "install file",
+        "download link"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "antivirus_malware",
+          "weight": 3
+        },
+        {
+          "responseId": "phishing_attachments",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "drive",
+      "aliases": [],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "removable_media",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "email",
+      "aliases": [
+        "mail",
+        "inbox",
+        "message"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "account_recovery",
+          "weight": 4
+        },
+        {
+          "responseId": "phishing_email_link",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "encrypted",
+      "aliases": [
+        "locked files",
+        "encrypted files",
+        "scrambled files"
+      ],
+      "category": "RansomwareAwareness",
+      "links": [
+        {
+          "responseId": "ransomware_awareness",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "evidence",
+      "aliases": [],
+      "category": "OnlineWellbeing",
+      "links": [
+        {
+          "responseId": "cyberbullying_reporting",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "external drive",
+      "aliases": [
+        "hard drive",
+        "external disk",
+        "portable drive"
+      ],
+      "category": "DataProtection",
+      "links": [
+        {
+          "responseId": "data_backup",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "file",
+      "aliases": [],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_attachments",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "files",
+      "aliases": [],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "data_backup",
+          "weight": 3
+        },
+        {
+          "responseId": "ransomware_awareness",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "find my device",
+      "aliases": [
+        "find my phone",
+        "device tracking",
+        "remote wipe"
+      ],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_device_lock",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "firmware",
+      "aliases": [],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "home_router",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "flash drive",
+      "aliases": [
+        "memory stick",
+        "thumb drive",
+        "usb stick"
+      ],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "removable_media",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "generate",
+      "aliases": [],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_manager",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "guess",
+      "aliases": [],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_strong_creation",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "hacked",
+      "aliases": [
+        "account hacked",
+        "taken over",
+        "compromised"
+      ],
+      "category": "IncidentResponse",
+      "links": [
+        {
+          "responseId": "incident_response",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "harassment",
+      "aliases": [
+        "abuse",
+        "bullying",
+        "targeting"
+      ],
+      "category": "OnlineWellbeing",
+      "links": [
+        {
+          "responseId": "cyberbullying_reporting",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "hotspot",
+      "aliases": [
+        "mobile hotspot",
+        "public hotspot",
+        "wifi hotspot"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "public_wifi",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "https",
+      "aliases": [
+        "secure connection",
+        "padlock",
+        "https website"
+      ],
+      "category": "SafeBrowsing",
+      "links": [
+        {
+          "responseId": "safe_browsing_https",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "impersonation",
+      "aliases": [
+        "pretending",
+        "fake identity",
+        "spoofing"
+      ],
+      "category": "SocialEngineering",
+      "links": [
+        {
+          "responseId": "social_engineering",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "incident",
+      "aliases": [],
+      "category": "IncidentResponse",
+      "links": [
+        {
+          "responseId": "incident_response",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "infection",
+      "aliases": [
+        "infected",
+        "malware infection",
+        "virus infection"
+      ],
+      "category": "RansomwareAwareness",
+      "links": [
+        {
+          "responseId": "ransomware_awareness",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "installer",
+      "aliases": [
+        "setup file",
+        "install program",
+        "installation file"
+      ],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "antivirus_malware",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "invoice",
+      "aliases": [
+        "bill",
+        "payment request",
+        "receipt"
+      ],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_attachments",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "length",
+      "aliases": [
+        "long password",
+        "password length",
+        "long passphrase"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_strong_creation",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "link",
+      "aliases": [
+        "url",
+        "hyperlink",
+        "click link"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "phishing_email_link",
+          "weight": 4
+        },
+        {
+          "responseId": "safe_browsing_urls",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "location",
+      "aliases": [
+        "gps",
+        "location access",
+        "tracking"
+      ],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_app_permissions",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "lock",
+      "aliases": [],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_device_lock",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "login",
+      "aliases": [
+        "sign in",
+        "log in",
+        "signin"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "otp_codes",
+          "weight": 3
+        },
+        {
+          "responseId": "password_reset",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "malware",
+      "aliases": [
+        "malicious software",
+        "virus",
+        "spyware"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "antivirus_malware",
+          "weight": 5
+        },
+        {
+          "responseId": "phishing_attachments",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "manager",
+      "aliases": [
+        "password manager",
+        "password app",
+        "password vault"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_manager",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "master password",
+      "aliases": [
+        "vault password",
+        "main password",
+        "primary password"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_manager",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "message",
+      "aliases": [
+        "text message",
+        "chat message",
+        "dm"
+      ],
+      "category": "ScamAwareness",
+      "links": [
+        {
+          "responseId": "scam_messages",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "mfa",
+      "aliases": [
+        "multi factor authentication",
+        "multi-factor authentication",
+        "2fa"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_push_fatigue",
+          "weight": 5
+        },
+        {
+          "responseId": "mfa_setup",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "microphone",
+      "aliases": [],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_app_permissions",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "mobile",
+      "aliases": [
+        "phone",
+        "smartphone",
+        "cellphone"
+      ],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_app_permissions",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "network",
+      "aliases": [
+        "wifi network",
+        "connection",
+        "lan"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "public_wifi",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "one time password",
+      "aliases": [
+        "one-time password",
+        "otp",
+        "verification code"
+      ],
+      "category": "AccountSafety",
+      "links": [
+        {
+          "responseId": "otp_codes",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "operating system",
+      "aliases": [
+        "os",
+        "windows",
+        "system software"
+      ],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "software_updates",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "otp",
+      "aliases": [],
+      "category": "AccountSafety",
+      "links": [
+        {
+          "responseId": "otp_codes",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "panic",
+      "aliases": [
+        "fear",
+        "scare tactic",
+        "pressure"
+      ],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_urgency",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "passphrase",
+      "aliases": [
+        "password phrase",
+        "long password",
+        "memorable phrase"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_strong_creation",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "password",
+      "aliases": [
+        "passcode",
+        "login password",
+        "account password"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_reset",
+          "weight": 5
+        },
+        {
+          "responseId": "password_reuse",
+          "weight": 5
+        },
+        {
+          "responseId": "password_strong_creation",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "password manager",
+      "aliases": [
+        "password vault",
+        "password app",
+        "credential manager"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_manager",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "patch",
+      "aliases": [],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "software_updates",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "payment",
+      "aliases": [
+        "pay",
+        "transaction",
+        "checkout"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "banking_safety",
+          "weight": 3
+        },
+        {
+          "responseId": "online_shopping",
+          "weight": 3
+        },
+        {
+          "responseId": "safe_browsing_https",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "permission",
+      "aliases": [
+        "access",
+        "app access",
+        "authorization"
+      ],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_app_permissions",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "personal information",
+      "aliases": [],
+      "category": "PrivacySafety",
+      "links": [
+        {
+          "responseId": "privacy_personal_info",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "phishing",
+      "aliases": [
+        "phish",
+        "phishing scam",
+        "fake login"
+      ],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_email_link",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "phone",
+      "aliases": [
+        "mobile phone",
+        "smartphone",
+        "cellphone"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "account_recovery",
+          "weight": 4
+        },
+        {
+          "responseId": "mobile_device_lock",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "pin",
+      "aliases": [
+        "passcode",
+        "phone pin",
+        "security pin"
+      ],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_device_lock",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "pressure",
+      "aliases": [
+        "urgency",
+        "rushed",
+        "forced"
+      ],
+      "category": "SocialEngineering",
+      "links": [
+        {
+          "responseId": "social_engineering",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "privacy",
+      "aliases": [
+        "private data",
+        "personal privacy",
+        "data privacy"
+      ],
+      "category": "PrivacySafety",
+      "links": [
+        {
+          "responseId": "privacy_personal_info",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "prize",
+      "aliases": [],
+      "category": "ScamAwareness",
+      "links": [
+        {
+          "responseId": "scam_messages",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "prompt",
+      "aliases": [
+        "approval prompt",
+        "login prompt",
+        "notification"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_push_fatigue",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "public",
+      "aliases": [
+        "publicly visible",
+        "visible to everyone",
+        "open profile"
+      ],
+      "category": "PrivacySafety",
+      "links": [
+        {
+          "responseId": "privacy_personal_info",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "public wifi",
+      "aliases": [
+        "public wi-fi",
+        "free wifi",
+        "shared wifi"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "public_wifi",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "purchase",
+      "aliases": [],
+      "category": "OnlineTransactionSafety",
+      "links": [
+        {
+          "responseId": "online_shopping",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "push",
+      "aliases": [
+        "push notification",
+        "approval notification",
+        "login push"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_push_fatigue",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "ransom",
+      "aliases": [
+        "payment demand",
+        "ransom demand",
+        "pay ransom"
+      ],
+      "category": "RansomwareAwareness",
+      "links": [
+        {
+          "responseId": "ransomware_awareness",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "ransomware",
+      "aliases": [
+        "ransomware attack",
+        "file ransom",
+        "crypto malware"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "data_backup",
+          "weight": 5
+        },
+        {
+          "responseId": "ransomware_awareness",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "recovery",
+      "aliases": [
+        "account recovery",
+        "restore access",
+        "recover account"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "account_recovery",
+          "weight": 3
+        },
+        {
+          "responseId": "data_backup",
+          "weight": 3
+        },
+        {
+          "responseId": "password_reset",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "refund",
+      "aliases": [],
+      "category": "ScamAwareness",
+      "links": [
+        {
+          "responseId": "scam_messages",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "removable",
+      "aliases": [
+        "external",
+        "portable",
+        "detachable"
+      ],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "removable_media",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "report",
+      "aliases": [
+        "flag",
+        "report abuse",
+        "submit report"
+      ],
+      "category": "OnlineWellbeing",
+      "links": [
+        {
+          "responseId": "cyberbullying_reporting",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "request",
+      "aliases": [
+        "ask",
+        "demand",
+        "instruction"
+      ],
+      "category": "SocialEngineering",
+      "links": [
+        {
+          "responseId": "social_engineering",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "reset",
+      "aliases": [
+        "password reset",
+        "reset password",
+        "change password"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_reset",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "restart",
+      "aliases": [],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "software_updates",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "reuse",
+      "aliases": [
+        "reused password",
+        "same password",
+        "password reuse"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_reuse",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "router",
+      "aliases": [
+        "wifi router",
+        "home router",
+        "modem"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "home_router",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "same password",
+      "aliases": [],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_reuse",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "scam",
+      "aliases": [
+        "fraud",
+        "con",
+        "fake message"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "phishing_email_link",
+          "weight": 3
+        },
+        {
+          "responseId": "scam_messages",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "scan",
+      "aliases": [
+        "security scan",
+        "virus scan",
+        "malware scan"
+      ],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "antivirus_malware",
+          "weight": 3
+        },
+        {
+          "responseId": "removable_media",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "screen lock",
+      "aliases": [],
+      "category": "MobileSafety",
+      "links": [
+        {
+          "responseId": "mobile_device_lock",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "secure",
+      "aliases": [
+        "safe",
+        "protected",
+        "encrypted connection"
+      ],
+      "category": "SafeBrowsing",
+      "links": [
+        {
+          "responseId": "safe_browsing_https",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "security key",
+      "aliases": [],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_setup",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "security question",
+      "aliases": [],
+      "category": "AccountSafety",
+      "links": [
+        {
+          "responseId": "account_recovery",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "sender",
+      "aliases": [
+        "from address",
+        "email sender",
+        "sender address"
+      ],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_email_link",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "shopping",
+      "aliases": [],
+      "category": "OnlineTransactionSafety",
+      "links": [
+        {
+          "responseId": "online_shopping",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "sign in",
+      "aliases": [
+        "login",
+        "log in",
+        "signin"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_push_fatigue",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "site",
+      "aliases": [],
+      "category": "SafeBrowsing",
+      "links": [
+        {
+          "responseId": "safe_browsing_https",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "sms",
+      "aliases": [],
+      "category": "ScamAwareness",
+      "links": [
+        {
+          "responseId": "scam_messages",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "social engineering",
+      "aliases": [
+        "manipulation",
+        "human hacking",
+        "impersonation scam"
+      ],
+      "category": "SocialEngineering",
+      "links": [
+        {
+          "responseId": "social_engineering",
+          "weight": 5
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "social media",
+      "aliases": [
+        "facebook",
+        "instagram",
+        "tiktok"
+      ],
+      "category": "PrivacySafety",
+      "links": [
+        {
+          "responseId": "privacy_personal_info",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "software",
+      "aliases": [],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "software_updates",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "storage",
+      "aliases": [],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "removable_media",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "store",
+      "aliases": [],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "online_shopping",
+          "weight": 3
+        },
+        {
+          "responseId": "password_manager",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "strong",
+      "aliases": [
+        "secure",
+        "hard to guess",
+        "robust"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_strong_creation",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "support",
+      "aliases": [],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "otp_codes",
+          "weight": 3
+        },
+        {
+          "responseId": "social_engineering",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "suspicious",
+      "aliases": [
+        "strange",
+        "weird",
+        "fishy"
+      ],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_email_link",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "suspicious activity",
+      "aliases": [],
+      "category": "IncidentResponse",
+      "links": [
+        {
+          "responseId": "incident_response",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "threat",
+      "aliases": [],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_urgency",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "transaction",
+      "aliases": [],
+      "category": "OnlineTransactionSafety",
+      "links": [
+        {
+          "responseId": "banking_safety",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "trusted device",
+      "aliases": [
+        "known device",
+        "remembered device",
+        "recognized device"
+      ],
+      "category": "AccountSafety",
+      "links": [
+        {
+          "responseId": "account_recovery",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "two factor",
+      "aliases": [
+        "two-factor",
+        "2fa",
+        "two step"
+      ],
+      "category": "MultiFactorAuthentication",
+      "links": [
+        {
+          "responseId": "mfa_setup",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "unique",
+      "aliases": [
+        "different",
+        "not reused",
+        "one of a kind"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_reuse",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "update",
+      "aliases": [
+        "updates",
+        "security update",
+        "software update"
+      ],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "software_updates",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "urgent",
+      "aliases": [],
+      "category": "PhishingAwareness",
+      "links": [
+        {
+          "responseId": "phishing_urgency",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "url",
+      "aliases": [
+        "link",
+        "web address",
+        "website address"
+      ],
+      "category": "SafeBrowsing",
+      "links": [
+        {
+          "responseId": "safe_browsing_urls",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "usb",
+      "aliases": [
+        "usb drive",
+        "flash drive",
+        "memory stick"
+      ],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "removable_media",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "vault",
+      "aliases": [
+        "password vault",
+        "secure vault",
+        "credential vault"
+      ],
+      "category": "PasswordSafety",
+      "links": [
+        {
+          "responseId": "password_manager",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "verification",
+      "aliases": [
+        "verify",
+        "confirmation",
+        "security verification"
+      ],
+      "category": "AccountSafety",
+      "links": [
+        {
+          "responseId": "otp_codes",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "verify",
+      "aliases": [
+        "confirm",
+        "check",
+        "validate"
+      ],
+      "category": "CrossCategory",
+      "links": [
+        {
+          "responseId": "phishing_urgency",
+          "weight": 3
+        },
+        {
+          "responseId": "social_engineering",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "virus",
+      "aliases": [
+        "malware",
+        "computer virus",
+        "infection"
+      ],
+      "category": "DeviceSafety",
+      "links": [
+        {
+          "responseId": "antivirus_malware",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "vpn",
+      "aliases": [
+        "virtual private network",
+        "secure tunnel",
+        "privacy vpn"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "public_wifi",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "website",
+      "aliases": [
+        "site",
+        "web page",
+        "webpage"
+      ],
+      "category": "SafeBrowsing",
+      "links": [
+        {
+          "responseId": "safe_browsing_urls",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "wifi",
+      "aliases": [
+        "wi-fi",
+        "wireless",
+        "wireless network"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "public_wifi",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "wifi password",
+      "aliases": [
+        "wireless password",
+        "network password",
+        "wifi key"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "home_router",
+          "weight": 4
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "wpa2",
+      "aliases": [
+        "wifi security",
+        "wireless encryption",
+        "wpa"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "home_router",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "wpa3",
+      "aliases": [
+        "wifi security",
+        "wireless encryption",
+        "wpa"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "home_router",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    },
+    {
+      "text": "wps",
+      "aliases": [
+        "wifi protected setup",
+        "router button",
+        "wps pin"
+      ],
+      "category": "NetworkSafety",
+      "links": [
+        {
+          "responseId": "home_router",
+          "weight": 3
+        }
+      ],
+      "matchRole": "TopicEvidence"
+    }
+  ]
+}

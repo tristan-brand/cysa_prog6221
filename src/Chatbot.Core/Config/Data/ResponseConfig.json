@@ -1,0 +1,489 @@
+{
+  "systemMessages": {
+    "openingGreeting": "Hello [username]! I'm CYSA - your Cyber Safety Assistant. What can I help with today?",
+    "introduction": "I can help you stay safer online.",
+    "helpHeader": "I can help with:",
+    "helpItems": [
+      "Greeting you and introducing myself",
+      "Explaining my purpose",
+      "Password safety advice",
+      "Phishing scam awareness",
+      "Safe browsing tips"
+    ],
+    "fallback": [
+      "I'm not sure I understand.",
+      "Could you rephrase that?"
+    ],
+    "farewell": [
+      "Goodbye!",
+      "Stay safe online!"
+    ]
+  },
+  "responses": [
+    {
+      "id": "smalltalk_greeting",
+      "intent": "SmallTalk",
+      "title": "greetings",
+      "header": "Hello, ",
+      "body": [
+        "I am CYSA, your Cyber Safety Assistant.",
+        "you can ask me about phishing, passwords, scams, privacy, malware, public Wi-Fi, or account recovery.",
+        "tell me what happened in plain language and I will help you choose a safer next step."
+      ],
+      "priority": 1,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like help choosing a cyber safety topic?",
+      "memoryKey": "SmallTalk:smalltalk_greeting"
+    },
+    {
+      "id": "smalltalk_gratitude",
+      "intent": "SmallTalk",
+      "title": "thanks and appreciation",
+      "header": "You're welcome, ",
+      "body": [
+        "I am glad I could help.",
+        "keep pausing before clicking links, sharing codes, or entering personal information.",
+        "ask another question any time you want to check whether something feels safe."
+      ],
+      "priority": 2,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like help with another cyber safety question?",
+      "memoryKey": "SmallTalk:smalltalk_gratitude"
+    },
+    {
+      "id": "phishing_email_link",
+      "intent": "PhishingAwareness",
+      "title": "suspicious emails and links",
+      "header": "For suspicious emails and links, ",
+      "body": [
+        "check the sender address carefully and avoid clicking links directly from the message.",
+        "open the official website yourself instead of trusting a link sent by email or text.",
+        "look for pressure tactics, spelling mistakes, unusual domains, and requests for private information."
+      ],
+      "priority": 10,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for suspicious emails and links?",
+      "memoryKey": "PhishingAwareness:phishing_email_link"
+    },
+    {
+      "id": "phishing_attachments",
+      "intent": "PhishingAwareness",
+      "title": "unexpected attachments",
+      "header": "For unexpected attachments, ",
+      "body": [
+        "do not open the file unless you are sure who sent it and why it was sent.",
+        "confirm with the sender through a trusted channel before downloading or enabling content.",
+        "treat invoice, delivery, and document attachments carefully because attackers often use them as bait."
+      ],
+      "priority": 11,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for unexpected attachments?",
+      "memoryKey": "PhishingAwareness:phishing_attachments"
+    },
+    {
+      "id": "phishing_urgency",
+      "intent": "PhishingAwareness",
+      "title": "urgent security messages",
+      "header": "For urgent security messages, ",
+      "body": [
+        "pause before acting because attackers often create panic to make people click without thinking.",
+        "verify the request through the official app, website, or support number instead of replying to the message.",
+        "be extra cautious when a message threatens account closure, payment failure, or immediate legal action."
+      ],
+      "priority": 12,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for urgent security messages?",
+      "memoryKey": "PhishingAwareness:phishing_urgency"
+    },
+    {
+      "id": "password_strong_creation",
+      "intent": "PasswordSafety",
+      "title": "strong passwords",
+      "header": "For strong passwords, ",
+      "body": [
+        "use a long passphrase with a mix of words, numbers, and symbols that is hard to guess.",
+        "avoid names, birthdays, common words, keyboard patterns, and anything linked to your public profile.",
+        "make the password long enough that it stays strong even if an attacker tries automated guessing."
+      ],
+      "priority": 20,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for strong passwords?",
+      "memoryKey": "PasswordSafety:password_strong_creation"
+    },
+    {
+      "id": "password_reuse",
+      "intent": "PasswordSafety",
+      "title": "password reuse",
+      "header": "For password reuse, ",
+      "body": [
+        "use a different password for every important account so one breach does not unlock everything.",
+        "change reused passwords immediately on email, banking, school, work, and social media accounts.",
+        "prioritize unique passwords for accounts that contain money, private messages, or recovery options."
+      ],
+      "priority": 21,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for password reuse?",
+      "memoryKey": "PasswordSafety:password_reuse"
+    },
+    {
+      "id": "password_manager",
+      "intent": "PasswordSafety",
+      "title": "password managers",
+      "header": "For password managers, ",
+      "body": [
+        "use a trusted password manager to generate and store unique passwords safely.",
+        "protect the manager with a strong master password and enable multi-factor authentication where possible.",
+        "let the manager create random passwords instead of trying to remember many weak variations."
+      ],
+      "priority": 22,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for password managers?",
+      "memoryKey": "PasswordSafety:password_manager"
+    },
+    {
+      "id": "password_reset",
+      "intent": "PasswordSafety",
+      "title": "password resets",
+      "header": "For password resets, ",
+      "body": [
+        "go to the official website yourself and reset the password from there.",
+        "avoid using reset links from suspicious messages because they may lead to fake login pages.",
+        "after resetting, review recent account activity and sign out of other sessions if the service allows it."
+      ],
+      "priority": 23,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for password resets?",
+      "memoryKey": "PasswordSafety:password_reset"
+    },
+    {
+      "id": "mfa_setup",
+      "intent": "MultiFactorAuthentication",
+      "title": "multi-factor authentication",
+      "header": "For multi-factor authentication, ",
+      "body": [
+        "enable it on important accounts so a stolen password is not enough to sign in.",
+        "use an authenticator app or security key where possible because they are safer than SMS codes.",
+        "save backup codes in a secure place so you can recover access if your device is lost."
+      ],
+      "priority": 30,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for multi-factor authentication?",
+      "memoryKey": "MultiFactorAuthentication:mfa_setup"
+    },
+    {
+      "id": "mfa_push_fatigue",
+      "intent": "MultiFactorAuthentication",
+      "title": "unexpected MFA prompts",
+      "header": "For unexpected MFA prompts, ",
+      "body": [
+        "deny the request because it may mean someone already has your password.",
+        "change your password immediately if you receive repeated sign-in approval requests.",
+        "report the prompt to your school, work, or service provider if the account is managed by them."
+      ],
+      "priority": 31,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for unexpected MFA prompts?",
+      "memoryKey": "MultiFactorAuthentication:mfa_push_fatigue"
+    },
+    {
+      "id": "safe_browsing_urls",
+      "intent": "SafeBrowsing",
+      "title": "checking website addresses",
+      "header": "For checking website addresses, ",
+      "body": [
+        "read the domain carefully before signing in or entering personal information.",
+        "watch for lookalike spelling, extra words, strange endings, and shortened links.",
+        "use bookmarks or type important addresses yourself for banking, email, and school portals."
+      ],
+      "priority": 40,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for checking website addresses?",
+      "memoryKey": "SafeBrowsing:safe_browsing_urls"
+    },
+    {
+      "id": "safe_browsing_https",
+      "intent": "SafeBrowsing",
+      "title": "secure websites",
+      "header": "For secure websites, ",
+      "body": [
+        "look for HTTPS before entering sensitive information, but remember that HTTPS alone does not prove a site is trustworthy.",
+        "avoid entering passwords or payment details on pages that show browser security warnings.",
+        "leave the site if the certificate warning, domain, or page content does not match what you expected."
+      ],
+      "priority": 41,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for secure websites?",
+      "memoryKey": "SafeBrowsing:safe_browsing_https"
+    },
+    {
+      "id": "public_wifi",
+      "intent": "NetworkSafety",
+      "title": "public Wi-Fi",
+      "header": "For public Wi-Fi, ",
+      "body": [
+        "avoid sensitive activities like banking unless you trust the network and the website connection is secure.",
+        "use a VPN on public networks when you need extra privacy or are handling important accounts.",
+        "turn off auto-join so your device does not connect to unknown networks without asking."
+      ],
+      "priority": 50,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for public Wi-Fi?",
+      "memoryKey": "NetworkSafety:public_wifi"
+    },
+    {
+      "id": "home_router",
+      "intent": "NetworkSafety",
+      "title": "home router security",
+      "header": "For home router security, ",
+      "body": [
+        "change the default admin password so strangers cannot manage your router settings.",
+        "use WPA2 or WPA3 encryption with a strong Wi-Fi password.",
+        "keep router firmware updated and disable features you do not use, such as WPS or remote management."
+      ],
+      "priority": 51,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for home router security?",
+      "memoryKey": "NetworkSafety:home_router"
+    },
+    {
+      "id": "software_updates",
+      "intent": "DeviceSafety",
+      "title": "software updates",
+      "header": "For software updates, ",
+      "body": [
+        "install operating system, browser, and app updates because they often fix security weaknesses.",
+        "enable automatic updates where possible so important patches are not forgotten.",
+        "restart devices after updates when required so the protection actually takes effect."
+      ],
+      "priority": 60,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for software updates?",
+      "memoryKey": "DeviceSafety:software_updates"
+    },
+    {
+      "id": "antivirus_malware",
+      "intent": "DeviceSafety",
+      "title": "malware protection",
+      "header": "For malware protection, ",
+      "body": [
+        "keep reputable security software enabled and allow it to scan downloads and removable drives.",
+        "avoid cracked software, pirated media, and unknown installers because they are common malware sources.",
+        "disconnect from the internet and scan the device if it starts showing strange pop-ups or unexpected behavior."
+      ],
+      "priority": 61,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for malware protection?",
+      "memoryKey": "DeviceSafety:antivirus_malware"
+    },
+    {
+      "id": "removable_media",
+      "intent": "DeviceSafety",
+      "title": "USB drives",
+      "header": "For USB drives and removable media, ",
+      "body": [
+        "do not plug in unknown USB drives because they may contain malware or harmful scripts.",
+        "scan removable drives before opening files from them.",
+        "use trusted storage devices for school or work files and avoid sharing them with unknown computers."
+      ],
+      "priority": 62,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for USB drives?",
+      "memoryKey": "DeviceSafety:removable_media"
+    },
+    {
+      "id": "mobile_app_permissions",
+      "intent": "MobileSafety",
+      "title": "app permissions",
+      "header": "For app permissions, ",
+      "body": [
+        "only grant permissions that make sense for what the app is supposed to do.",
+        "review camera, microphone, contacts, location, and storage access regularly.",
+        "remove apps you no longer use because old apps can still collect data or become unsafe."
+      ],
+      "priority": 70,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for app permissions?",
+      "memoryKey": "MobileSafety:mobile_app_permissions"
+    },
+    {
+      "id": "mobile_device_lock",
+      "intent": "MobileSafety",
+      "title": "phone locking",
+      "header": "For phone locking, ",
+      "body": [
+        "use a strong PIN, password, fingerprint, or face unlock to protect the device.",
+        "set the screen to lock quickly when the phone is not being used.",
+        "enable find-my-device features so you can locate, lock, or erase the phone if it is lost."
+      ],
+      "priority": 71,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for phone locking?",
+      "memoryKey": "MobileSafety:mobile_device_lock"
+    },
+    {
+      "id": "social_engineering",
+      "intent": "SocialEngineering",
+      "title": "social engineering",
+      "header": "For social engineering, ",
+      "body": [
+        "be cautious when someone pressures you to act quickly, keep a secret, or bypass normal checks.",
+        "verify unusual requests through another trusted method before sharing information or sending money.",
+        "remember that attackers may pretend to be support staff, managers, friends, delivery companies, or banks."
+      ],
+      "priority": 80,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for social engineering?",
+      "memoryKey": "SocialEngineering:social_engineering"
+    },
+    {
+      "id": "privacy_personal_info",
+      "intent": "PrivacySafety",
+      "title": "personal information",
+      "header": "For personal information, ",
+      "body": [
+        "share only what is necessary because small details can help attackers guess passwords or recovery answers.",
+        "avoid posting your full birthday, address, school, workplace, travel plans, or ID documents publicly.",
+        "check privacy settings on social media so strangers cannot easily collect details about you."
+      ],
+      "priority": 90,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for personal information?",
+      "memoryKey": "PrivacySafety:privacy_personal_info"
+    },
+    {
+      "id": "data_backup",
+      "intent": "DataProtection",
+      "title": "backups",
+      "header": "For backups, ",
+      "body": [
+        "keep important files backed up so ransomware, theft, or device failure does not destroy them.",
+        "use at least one backup that is separate from your main device, such as cloud storage or an external drive.",
+        "test recovery occasionally so you know the backup works before an emergency happens."
+      ],
+      "priority": 100,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for backups?",
+      "memoryKey": "DataProtection:data_backup"
+    },
+    {
+      "id": "ransomware_awareness",
+      "intent": "RansomwareAwareness",
+      "title": "ransomware",
+      "header": "For ransomware, ",
+      "body": [
+        "avoid suspicious links, attachments, and unknown downloads because they can start an infection.",
+        "keep backups and updates in place so you have options if files are encrypted.",
+        "disconnect affected devices from the network quickly and ask for help before paying any ransom."
+      ],
+      "priority": 110,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for ransomware?",
+      "memoryKey": "RansomwareAwareness:ransomware_awareness"
+    },
+    {
+      "id": "online_shopping",
+      "intent": "OnlineTransactionSafety",
+      "title": "online shopping",
+      "header": "For online shopping, ",
+      "body": [
+        "buy from reputable websites and check reviews, return policies, and contact details before paying.",
+        "be suspicious of deals that are far cheaper than normal or require unusual payment methods.",
+        "use secure payment options and avoid sending card details through chat, email, or screenshots."
+      ],
+      "priority": 120,
+      "requiresActionOffer": false,
+      "actionPrompt": "Would you like immediate steps for online shopping?",
+      "memoryKey": "OnlineTransactionSafety:online_shopping"
+    },
+    {
+      "id": "banking_safety",
+      "intent": "OnlineTransactionSafety",
+      "title": "online banking",
+      "header": "For online banking, ",
+      "body": [
+        "open banking sites or apps directly instead of using links from messages.",
+        "enable account alerts so you notice suspicious transactions quickly.",
+        "contact the bank immediately through official channels if you entered details on a suspicious page."
+      ],
+      "priority": 121,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for online banking?",
+      "memoryKey": "OnlineTransactionSafety:banking_safety"
+    },
+    {
+      "id": "scam_messages",
+      "intent": "ScamAwareness",
+      "title": "scam messages",
+      "header": "For scam messages, ",
+      "body": [
+        "do not reply with personal details, passwords, one-time codes, or banking information.",
+        "verify prize, delivery, refund, and account problem messages through official channels.",
+        "block and report the sender if the message is clearly fraudulent or keeps repeating."
+      ],
+      "priority": 130,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for scam messages?",
+      "memoryKey": "ScamAwareness:scam_messages"
+    },
+    {
+      "id": "otp_codes",
+      "intent": "AccountSafety",
+      "title": "one-time codes",
+      "header": "For one-time codes, ",
+      "body": [
+        "never share one-time passwords or verification codes with anyone, even if they claim to be support.",
+        "treat unexpected codes as a warning that someone may be trying to access your account.",
+        "change your password and review account security if you receive codes you did not request."
+      ],
+      "priority": 140,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for one-time codes?",
+      "memoryKey": "AccountSafety:otp_codes"
+    },
+    {
+      "id": "account_recovery",
+      "intent": "AccountSafety",
+      "title": "account recovery",
+      "header": "For account recovery, ",
+      "body": [
+        "keep recovery email addresses and phone numbers up to date so you can regain access safely.",
+        "use recovery questions with answers that cannot be guessed from your social media.",
+        "review trusted devices and recovery options after any suspicious account activity."
+      ],
+      "priority": 141,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for account recovery?",
+      "memoryKey": "AccountSafety:account_recovery"
+    },
+    {
+      "id": "cyberbullying_reporting",
+      "intent": "OnlineWellbeing",
+      "title": "cyberbullying",
+      "header": "For cyberbullying, ",
+      "body": [
+        "save evidence, block the person, and use the platform's reporting tools.",
+        "do not respond with threats or private information because it can make the situation worse.",
+        "speak to a trusted person, teacher, parent, or support contact if the behavior continues or feels unsafe."
+      ],
+      "priority": 150,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for cyberbullying?",
+      "memoryKey": "OnlineWellbeing:cyberbullying_reporting"
+    },
+    {
+      "id": "incident_response",
+      "intent": "IncidentResponse",
+      "title": "suspected compromise",
+      "header": "For a suspected compromise, ",
+      "body": [
+        "change the password from a clean device and enable multi-factor authentication.",
+        "sign out of other sessions, review recent activity, and remove unknown recovery options.",
+        "report the incident to the service provider, school, workplace, or bank if sensitive accounts are involved."
+      ],
+      "priority": 160,
+      "requiresActionOffer": true,
+      "actionPrompt": "Would you like immediate steps for suspected compromise?",
+      "memoryKey": "IncidentResponse:incident_response"
+    }
+  ]
+}
